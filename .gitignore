@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Firebase service-account key for push (secret). google-services.json is fine to keep.
+*firebase-adminsdk*.json
+*service-account*.json

@@ -1,0 +1,10 @@
+# Not uploaded to EAS Build. EAS installs node_modules itself; .env is uploaded on purpose (it holds the server address).
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.jks
+*.keystore
+npm-debug.*
